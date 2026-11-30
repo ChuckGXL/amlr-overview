@@ -1,6 +1,6 @@
 // Written by monitor/fetch.py. Do not edit by hand.
 window.DIGEST={
- "generated": "2026-11-29T15:37+00:00",
+ "generated": "2026-11-30T19:19+00:00",
  "firstRun": false,
  "sources": [
   {
@@ -10,7 +10,7 @@ window.DIGEST={
    "kind": "rss",
    "state": "ok",
    "fetched": 30,
-   "new": 0
+   "new": 4
   },
   {
    "id": "amla-consultations",
@@ -28,7 +28,7 @@ window.DIGEST={
    "kind": "rss",
    "state": "ok",
    "fetched": 23,
-   "new": 0
+   "new": 3
   },
   {
    "id": "amla-hearings",
@@ -118,6 +118,128 @@ window.DIGEST={
   }
  ],
  "items": [
+  {
+   "id": "3cdd5aa14bca",
+   "found": "2026-11-30",
+   "backfill": false,
+   "sources": [
+    "AMLA · news & press releases"
+   ],
+   "source": "amla-news",
+   "title": "Press Release: AMLA finalises common criteria for cross-border sharing of financial intelligence",
+   "link": "https://www.amla.europa.eu/press-release-amla-finalises-common-criteria-cross-border-sharing-financial-intelligence_en",
+   "date": "2026-11-30",
+   "summary": "AMLA has submitted final draft Regulatory Technical Standards (RTS) to the European Commission that establish common criteria for determining whether a report of suspicions concerns another Member State.",
+   "matches": []
+  },
+  {
+   "id": "bd88838c7c92",
+   "found": "2026-11-30",
+   "backfill": false,
+   "sources": [
+    "AMLA · news & press releases"
+   ],
+   "source": "amla-news",
+   "title": "AMLA and the EDPB hold roundtable with technology providers on partnerships for information sharing",
+   "link": "https://www.amla.europa.eu/amla-and-edpb-hold-roundtable-technology-providers-partnerships-information-sharing_en",
+   "date": "2026-11-30",
+   "summary": "AMLA and the European Data Protection Board (EDPB) are holding an online roundtable today with technology providers that support AML/CFT information-sharing arrangements.",
+   "matches": [
+    {
+     "id": "gl-partnerships",
+     "how": "keyword “partnerships for information sharing”",
+     "suggest": "Add as a source if relevant."
+    }
+   ]
+  },
+  {
+   "id": "0a7e0053fccf",
+   "found": "2026-11-30",
+   "backfill": false,
+   "sources": [
+    "AMLA · news & press releases"
+   ],
+   "source": "amla-news",
+   "title": "Press Release: AMLA finalises standards for a common EU format for reporting suspicions",
+   "link": "https://www.amla.europa.eu/press-release-amla-finalises-standards-common-eu-format-reporting-suspicions_en",
+   "date": "2026-11-30",
+   "summary": "AMLA has submitted final draft Implementing Technical Standards (ITS) to the European Commission that set a common format for reporting suspicions to Financial Intelligence Units (FIUs) and for providing them, at their request, with transaction records.",
+   "matches": [
+    {
+     "id": "its-str",
+     "how": "keyword “format for reporting suspicions”",
+     "suggest": "Final text: status may move to Final, awaiting publication. Add as a source."
+    }
+   ]
+  },
+  {
+   "id": "42bac0b9e61d",
+   "found": "2026-11-30",
+   "backfill": false,
+   "sources": [
+    "AMLA · news & press releases"
+   ],
+   "source": "amla-news",
+   "title": "Supervision & AI: Executive Director Nicolas Vasse at ESMA Data Day 2026",
+   "link": "https://www.amla.europa.eu/news-media/news-articles/supervision-ai-executive-director-nicolas-vasse-esma-data-day-2026_en",
+   "date": "2026-11-30",
+   "summary": "Speaking alongside ESMA Executive Director Natasha Cazenave at ESMA Data Day 2026, Vasse addressed how the work of EU supervisors can benefit from new technologies.",
+   "matches": []
+  },
+  {
+   "id": "a0a891fa873d",
+   "found": "2026-11-30",
+   "backfill": false,
+   "sources": [
+    "AMLA · document library"
+   ],
+   "source": "amla-docs",
+   "title": "Annexes - draft ITS Art 69(3) AMLR",
+   "link": "https://www.amla.europa.eu/document/download/745d97b0-f616-4ff2-90d5-f91713b610bc_en?filename=Annexes%20to%20Draft%20ITS%20Art%2069%283%29%20AMLR.pdf",
+   "date": "2026-11-30",
+   "summary": "",
+   "matches": [
+    {
+     "id": "its-str",
+     "how": "Art. 69(3) AMLR",
+     "suggest": "Add as a source if relevant."
+    }
+   ]
+  },
+  {
+   "id": "08a90ee027e5",
+   "found": "2026-11-30",
+   "backfill": false,
+   "sources": [
+    "AMLA · document library"
+   ],
+   "source": "amla-docs",
+   "title": "Press Release - AMLA finalises standards for a common EU format for reporting suspicions",
+   "link": "https://www.amla.europa.eu/document/download/5428e2a7-f538-47b7-a0fe-cbabff11348d_en?filename=Press%20Release%20-%20AMLA%20finalises%20standards%20for%20a%20common%20EU%20format%20for%20reporting%20suspicions.pdf",
+   "date": "2026-11-30",
+   "summary": "",
+   "matches": [
+    {
+     "id": "its-str",
+     "how": "keyword “format for reporting suspicions”",
+     "suggest": "Final text: status may move to Final, awaiting publication. Add as a source."
+    }
+   ]
+  },
+  {
+   "id": "ab81237251ce",
+   "found": "2026-11-30",
+   "backfill": false,
+   "sources": [
+    "AMLA · document library"
+   ],
+   "source": "amla-docs",
+   "title": "Press Release - AMLA finalises common criteria for cross-border sharing of financial intelligence",
+   "link": "https://www.amla.europa.eu/document/download/557302be-7fad-4319-8e8d-406a19dc439e_en?filename=Press%20Release%20-%20AMLA%20finalises%20common%20criteria%20for%20cross-border%20sharing%20of%20financial%20intelligence.pdf",
+   "date": "2026-11-30",
+   "summary": "",
+   "matches": []
+  },
   {
    "id": "5dba876d6725",
    "found": "2026-11-27",

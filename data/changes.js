@@ -1,6 +1,38 @@
 // Written by monitor/changes.py. Do not edit by hand. Newest first.
 window.CHANGES=[
  {
+  "id": "5a97b1d08c8f",
+  "at": "2026-11-30T19:19+00:00",
+  "date": "2026-11-30",
+  "inst": "its-str",
+  "short": "ITS STR template",
+  "how": "auto",
+  "why": "The final text was published and sent to the Commission.",
+  "link": "https://www.amla.europa.eu/press-release-amla-finalises-standards-common-eu-format-reporting-suspicions_en",
+  "changes": [
+   {
+    "field": "status",
+    "old": "closed",
+    "new": "final"
+   },
+   {
+    "field": "Step",
+    "old": "",
+    "new": "Final draft, November 30, 2026"
+   },
+   {
+    "field": "Step",
+    "old": "",
+    "new": "Submitted to the Commission, November 30, 2026"
+   },
+   {
+    "field": "Source",
+    "old": "",
+    "new": "Press Release: AMLA finalises standards for a common EU format for reporting suspicions"
+   }
+  ]
+ },
+ {
   "id": "0133b3db9241",
   "at": "2026-11-26T16:57+00:00",
   "date": "2026-11-26",
