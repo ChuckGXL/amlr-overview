@@ -1,6 +1,6 @@
 // Written by monitor/fetch.py. Do not edit by hand.
 window.DIGEST={
- "generated": "2026-12-02T02:40+00:00",
+ "generated": "2026-12-03T07:29+00:00",
  "firstRun": false,
  "sources": [
   {
@@ -10,7 +10,7 @@ window.DIGEST={
    "kind": "rss",
    "state": "ok",
    "fetched": 30,
-   "new": 0
+   "new": 1
   },
   {
    "id": "amla-consultations",
@@ -28,7 +28,7 @@ window.DIGEST={
    "kind": "rss",
    "state": "ok",
    "fetched": 21,
-   "new": 0
+   "new": 1
   },
   {
    "id": "amla-hearings",
@@ -90,8 +90,8 @@ window.DIGEST={
    "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Document",
    "kind": "tk",
    "state": "ok",
-   "fetched": 8,
-   "new": 0
+   "fetched": 11,
+   "new": 3
   },
   {
    "id": "ob",
@@ -118,6 +118,76 @@ window.DIGEST={
   }
  ],
  "items": [
+  {
+   "id": "1c17556cbf38",
+   "found": "2026-12-03",
+   "backfill": false,
+   "sources": [
+    "AMLA · news & press releases"
+   ],
+   "source": "amla-news",
+   "title": "Press Release: AMLA publishes guidelines for assessing and monitoring money laundering risks",
+   "link": "https://www.amla.europa.eu/press-release-amla-publishes-guidelines-assessing-and-monitoring-money-laundering-risks_en",
+   "date": "2026-12-02",
+   "summary": "AMLA has today published two sets of guidelines setting out how businesses and professionals covered by EU anti-money laundering rules should identify, assess and monitor money laundering and terrorist financing risks.",
+   "matches": []
+  },
+  {
+   "id": "72dc911c8d64",
+   "found": "2026-12-03",
+   "backfill": false,
+   "sources": [
+    "AMLA · document library"
+   ],
+   "source": "amla-docs",
+   "title": "Press Release - AMLA publishes guidelines for assessing and monitoring money laundering risks",
+   "link": "https://www.amla.europa.eu/document/download/e3dd65b3-ccdc-4dd8-83ee-f77cdeb4d9f5_en?filename=Press%20Release%20-%20AMLA%20publishes%20guidelines%20for%20assessing%20and%20monitoring%20money%20laundering%20risks.pdf",
+   "date": "2026-12-02",
+   "summary": "",
+   "matches": []
+  },
+  {
+   "id": "4727a8c080d8",
+   "found": "2026-12-03",
+   "backfill": false,
+   "sources": [
+    "Tweede Kamer · parliamentary documents"
+   ],
+   "source": "tk",
+   "title": "Bijlage: Overzicht acties antiwitwasaanpak",
+   "link": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Document(35511672-69fc-40e5-961d-219ea8f35840)/resource",
+   "date": "2026-12-02",
+   "summary": "",
+   "matches": []
+  },
+  {
+   "id": "d75f9b5b0e22",
+   "found": "2026-12-03",
+   "backfill": false,
+   "sources": [
+    "Tweede Kamer · parliamentary documents"
+   ],
+   "source": "tk",
+   "title": "Brief regering: Voortgang antiwitwasaanpak",
+   "link": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Document(b910c663-570e-4fbe-9093-7063e2f65873)/resource",
+   "date": "2026-12-02",
+   "summary": "",
+   "matches": []
+  },
+  {
+   "id": "60059919b365",
+   "found": "2026-12-03",
+   "backfill": false,
+   "sources": [
+    "Tweede Kamer · parliamentary documents"
+   ],
+   "source": "tk",
+   "title": "Bijlage: Beslisnota bij Kamerbrief over Voortgang antiwitwasaanpak",
+   "link": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Document(f3a12ec2-e7c2-4c85-b9dc-77027b45aa9e)/resource",
+   "date": "2026-12-02",
+   "summary": "",
+   "matches": []
+  },
   {
    "id": "3cdd5aa14bca",
    "found": "2026-11-30",
