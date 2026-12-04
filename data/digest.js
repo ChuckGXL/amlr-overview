@@ -1,6 +1,6 @@
 // Written by monitor/fetch.py. Do not edit by hand.
 window.DIGEST={
- "generated": "2026-12-03T07:29+00:00",
+ "generated": "2026-12-04T14:55+00:00",
  "firstRun": false,
  "sources": [
   {
@@ -28,7 +28,7 @@ window.DIGEST={
    "kind": "rss",
    "state": "ok",
    "fetched": 21,
-   "new": 1
+   "new": 0
   },
   {
    "id": "amla-hearings",
@@ -54,8 +54,8 @@ window.DIGEST={
    "url": "https://www.amla.europa.eu/node/267/rss_en",
    "kind": "rss",
    "state": "ok",
-   "fetched": 2,
-   "new": 0
+   "fetched": 3,
+   "new": 1
   },
   {
    "id": "eba",
@@ -82,7 +82,7 @@ window.DIGEST={
    "kind": "rss",
    "state": "ok",
    "fetched": 2,
-   "new": 0
+   "new": 1
   },
   {
    "id": "tk",
@@ -90,8 +90,8 @@ window.DIGEST={
    "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Document",
    "kind": "tk",
    "state": "ok",
-   "fetched": 11,
-   "new": 3
+   "fetched": 12,
+   "new": 1
   },
   {
    "id": "ob",
@@ -118,6 +118,80 @@ window.DIGEST={
   }
  ],
  "items": [
+  {
+   "id": "d6411aed5a73",
+   "found": "2026-12-04",
+   "backfill": false,
+   "sources": [
+    "Tweede Kamer · parliamentary documents"
+   ],
+   "source": "tk",
+   "title": "Convocatie commissieactiviteit: Herziene convocatie commissiedebat Bestrijding witwassen en terrorismefinanciering",
+   "link": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Document(c6ffc395-2bdd-4b25-85de-a693596f3388)/resource",
+   "date": "2026-12-04",
+   "summary": "",
+   "matches": []
+  },
+  {
+   "id": "a2427c1c392c",
+   "found": "2026-12-04",
+   "backfill": false,
+   "sources": [
+    "AMLA · news & press releases"
+   ],
+   "source": "amla-news",
+   "title": "AMLA publishes findings on the Central Contact Point framework",
+   "link": "https://www.amla.europa.eu/amla-publishes-findings-central-contact-point-framework_en",
+   "date": "2026-12-03",
+   "summary": "AMLA has published its report on how the Central Contact Point (CCP) framework for electronic money institutions (EMIs) and payment service providers (PSPs) has been implemented and applied in practice.",
+   "matches": [
+    {
+     "id": "rts-ccp",
+     "how": "keyword “central contact point”",
+     "suggest": "Add as a source if relevant."
+    }
+   ]
+  },
+  {
+   "id": "8ac1cf55ee7b",
+   "found": "2026-12-04",
+   "backfill": false,
+   "sources": [
+    "AMLA · reports & notes"
+   ],
+   "source": "amla-reports",
+   "title": "Report on Central Contact Points",
+   "link": "https://www.amla.europa.eu/document/download/5d95fcc7-0508-49e2-9a2e-67bc165d2ff0_en?filename=Report%20on%20Central%20Contact%20Points.pdf",
+   "date": "2026-12-03",
+   "summary": "",
+   "matches": [
+    {
+     "id": "rts-ccp",
+     "how": "keyword “central contact points”",
+     "suggest": "Add as a source if relevant."
+    }
+   ]
+  },
+  {
+   "id": "05facd086493",
+   "found": "2026-12-04",
+   "backfill": false,
+   "sources": [
+    "AFM · news for professionals (AML items only)"
+   ],
+   "source": "afm",
+   "title": "Publiekscommunicatie rijksoverheid over poortwachtersfunctie witwassen",
+   "link": "https://www.afm.nl/nl-nl/sector/actueel/2026/nov/sb-rijksoverheid-poortwachters-witwassen",
+   "date": "2026-11-02",
+   "summary": "Met een animatievideo en een informatieblad informeert de rijksoverheid consumenten over de rol van poortwachters bij het tegengaan van witwassen, terrorismefinanciering en andere vormen van financiële criminaliteit. Consumenten kunnen geconfronteerd worden met vragen van financiële ondernemingen over bijvoorbeeld de…",
+   "matches": [
+    {
+     "id": "nl-afm-wwft",
+     "how": "keyword “witwassen”",
+     "suggest": "Add as a source if relevant."
+    }
+   ]
+  },
   {
    "id": "1c17556cbf38",
    "found": "2026-12-03",
