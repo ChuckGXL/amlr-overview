@@ -1,6 +1,6 @@
 // Written by monitor/fetch.py. Do not edit by hand.
 window.DIGEST={
- "generated": "2026-12-06T15:42+00:00",
+ "generated": "2026-12-07T19:40+00:00",
  "firstRun": false,
  "sources": [
   {
@@ -81,8 +81,8 @@ window.DIGEST={
    "url": "https://www.afm.nl/nl-nl/rss-feed/nieuws-professionals",
    "kind": "rss",
    "state": "ok",
-   "fetched": 2,
-   "new": 0
+   "fetched": 3,
+   "new": 1
   },
   {
    "id": "tk",
@@ -90,8 +90,8 @@ window.DIGEST={
    "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Document",
    "kind": "tk",
    "state": "ok",
-   "fetched": 12,
-   "new": 0
+   "fetched": 13,
+   "new": 1
   },
   {
    "id": "ob",
@@ -118,6 +118,40 @@ window.DIGEST={
   }
  ],
  "items": [
+  {
+   "id": "902defd8c526",
+   "found": "2026-12-07",
+   "backfill": false,
+   "sources": [
+    "AFM · news for professionals (AML items only)"
+   ],
+   "source": "afm",
+   "title": "Instellingen geïnformeerd over mogelijk direct Europees toezicht op witwasaanpak",
+   "link": "https://www.afm.nl/nl-nl/sector/actueel/2026/dec/sb-voorlopige-amla-partijen",
+   "date": "2026-12-07",
+   "summary": "De nieuwe Europese anti-witwasautoriteit (AMLA) heeft de lijst met provisionally eligible instellingen vastgesteld. Dit is een lijst met instellingen die mogelijk onder direct toezicht van AMLA komen te vallen per uiterlijk 1 januari 2028. Instellingen die AMLA heeft aangemerkt als provisionally eligible instelling…",
+   "matches": [
+    {
+     "id": "rts-selection",
+     "how": "keyword “provisionally eligible”",
+     "suggest": "Add as a source if relevant."
+    }
+   ]
+  },
+  {
+   "id": "0e9a2c142a2d",
+   "found": "2026-12-07",
+   "backfill": false,
+   "sources": [
+    "Tweede Kamer · parliamentary documents"
+   ],
+   "source": "tk",
+   "title": "Antwoord schriftelijke vragen: Antwoord op vragen van het lid Bikkers over het bericht 'Jongerenwerk Amsterdam verdacht van betrokkenheid bij grote witwasconstructie: gemeente stak miljoenen subsidie in stichting'",
+   "link": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Document(3a4cbe17-842e-4736-baf5-d3faa27cec2c)/resource",
+   "date": "2026-12-07",
+   "summary": "",
+   "matches": []
+  },
   {
    "id": "d6411aed5a73",
    "found": "2026-12-04",
