@@ -1,6 +1,6 @@
 // Written by monitor/fetch.py. Do not edit by hand.
 window.DIGEST={
- "generated": "2026-12-07T19:40+00:00",
+ "generated": "2026-12-08T18:33+00:00",
  "firstRun": false,
  "sources": [
   {
@@ -28,7 +28,7 @@ window.DIGEST={
    "kind": "rss",
    "state": "ok",
    "fetched": 21,
-   "new": 0
+   "new": 1
   },
   {
    "id": "amla-hearings",
@@ -82,7 +82,7 @@ window.DIGEST={
    "kind": "rss",
    "state": "ok",
    "fetched": 3,
-   "new": 1
+   "new": 0
   },
   {
    "id": "tk",
@@ -91,7 +91,7 @@ window.DIGEST={
    "kind": "tk",
    "state": "ok",
    "fetched": 13,
-   "new": 1
+   "new": 0
   },
   {
    "id": "ob",
@@ -118,6 +118,20 @@ window.DIGEST={
   }
  ],
  "items": [
+  {
+   "id": "802101a83747",
+   "found": "2026-12-08",
+   "backfill": false,
+   "sources": [
+    "AMLA · document library"
+   ],
+   "source": "amla-docs",
+   "title": "ED Decision on extension of the Reserve List_December 2027",
+   "link": "https://www.amla.europa.eu/document/download/a309f0de-b429-4322-9d0f-bb31d765f4be_en?filename=ED%20Decision%20on%20extension%20of%20the%20RL_December%202027.pdf",
+   "date": "2026-12-08",
+   "summary": "",
+   "matches": []
+  },
   {
    "id": "902defd8c526",
    "found": "2026-12-07",
