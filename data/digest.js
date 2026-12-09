@@ -1,6 +1,6 @@
 // Written by monitor/fetch.py. Do not edit by hand.
 window.DIGEST={
- "generated": "2026-12-08T18:33+00:00",
+ "generated": "2026-12-09T21:07+00:00",
  "firstRun": false,
  "sources": [
   {
@@ -10,7 +10,7 @@ window.DIGEST={
    "kind": "rss",
    "state": "ok",
    "fetched": 30,
-   "new": 0
+   "new": 1
   },
   {
    "id": "amla-consultations",
@@ -28,7 +28,7 @@ window.DIGEST={
    "kind": "rss",
    "state": "ok",
    "fetched": 21,
-   "new": 1
+   "new": 0
   },
   {
    "id": "amla-hearings",
@@ -118,6 +118,26 @@ window.DIGEST={
   }
  ],
  "items": [
+  {
+   "id": "79fd89ee248f",
+   "found": "2026-12-09",
+   "backfill": false,
+   "sources": [
+    "AMLA · news & press releases"
+   ],
+   "source": "amla-news",
+   "title": "AMLA publishes report on the Central Contact Point framework",
+   "link": "https://www.amla.europa.eu/amla-publishes-report-central-contact-point-framework_en",
+   "date": "2026-12-09",
+   "summary": "AMLA has published its report on how the Central Contact Point (CCP) framework for electronic money institutions (EMIs) and payment service providers (PSPs) has been implemented and applied in practice.",
+   "matches": [
+    {
+     "id": "rts-ccp",
+     "how": "keyword “central contact point”",
+     "suggest": "Add as a source if relevant."
+    }
+   ]
+  },
   {
    "id": "802101a83747",
    "found": "2026-12-08",
