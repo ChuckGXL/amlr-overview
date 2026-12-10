@@ -1,6 +1,6 @@
 // Written by monitor/fetch.py. Do not edit by hand.
 window.DIGEST={
- "generated": "2026-12-09T21:07+00:00",
+ "generated": "2026-12-10T22:51+00:00",
  "firstRun": false,
  "sources": [
   {
@@ -10,7 +10,7 @@ window.DIGEST={
    "kind": "rss",
    "state": "ok",
    "fetched": 30,
-   "new": 1
+   "new": 0
   },
   {
    "id": "amla-consultations",
@@ -90,7 +90,7 @@ window.DIGEST={
    "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Document",
    "kind": "tk",
    "state": "ok",
-   "fetched": 13,
+   "fetched": 8,
    "new": 0
   },
   {
