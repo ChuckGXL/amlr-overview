@@ -1,6 +1,6 @@
 // Written by monitor/fetch.py. Do not edit by hand.
 window.DIGEST={
- "generated": "2026-12-13T21:43+00:00",
+ "generated": "2026-12-15T01:52+00:00",
  "firstRun": false,
  "sources": [
   {
@@ -45,7 +45,7 @@ window.DIGEST={
    "url": "https://www.amla.europa.eu/node/4/rss_en",
    "kind": "rss",
    "state": "ok",
-   "fetched": 4,
+   "fetched": 2,
    "new": 0
   },
   {
