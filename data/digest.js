@@ -1,6 +1,6 @@
 // Written by monitor/fetch.py. Do not edit by hand.
 window.DIGEST={
- "generated": "2026-12-15T01:52+00:00",
+ "generated": "2026-12-16T02:23+00:00",
  "firstRun": false,
  "sources": [
   {
@@ -10,7 +10,7 @@ window.DIGEST={
    "kind": "rss",
    "state": "ok",
    "fetched": 30,
-   "new": 0
+   "new": 2
   },
   {
    "id": "amla-consultations",
@@ -27,8 +27,8 @@ window.DIGEST={
    "url": "https://www.amla.europa.eu/node/105/rss_en",
    "kind": "rss",
    "state": "ok",
-   "fetched": 21,
-   "new": 0
+   "fetched": 22,
+   "new": 1
   },
   {
    "id": "amla-hearings",
@@ -54,8 +54,8 @@ window.DIGEST={
    "url": "https://www.amla.europa.eu/node/267/rss_en",
    "kind": "rss",
    "state": "ok",
-   "fetched": 3,
-   "new": 0
+   "fetched": 4,
+   "new": 1
   },
   {
    "id": "eba",
@@ -118,6 +118,62 @@ window.DIGEST={
   }
  ],
  "items": [
+  {
+   "id": "223510ac7f88",
+   "found": "2026-12-16",
+   "backfill": false,
+   "sources": [
+    "AMLA · news & press releases"
+   ],
+   "source": "amla-news",
+   "title": "Stronger together: AMLA Executive Board Member Hennie Verbeek-Kusters speaks at FIU Liechtenstein's 25th anniversary",
+   "link": "https://www.amla.europa.eu/news-media/news-articles/stronger-together-amla-executive-board-member-hennie-verbeek-kusters-speaks-fiu-liechtensteins-25th_en",
+   "date": "2026-12-15",
+   "summary": "AMLA Executive Board Member Hennie Verbeek-Kusters delivered a keynote speech at the 25th anniversary of the Financial Intelligence Unit of Liechtenstein, celebrated in Vaduz on 23 and 24 November 2026.",
+   "matches": []
+  },
+  {
+   "id": "ff6acbbe42ce",
+   "found": "2026-12-16",
+   "backfill": false,
+   "sources": [
+    "AMLA · news & press releases"
+   ],
+   "source": "amla-news",
+   "title": "AMLA Crypto Report: assessing ML/TF risks in the EU crypto-assets sector",
+   "link": "https://www.amla.europa.eu/amla-crypto-report-assessing-mltf-risks-eu-crypto-assets-sector_en",
+   "date": "2026-12-15",
+   "summary": "AMLA has published its 2026 thematic risk report on money laundering and terrorist financing (ML/TF) in the EU crypto-asset sector.",
+   "matches": []
+  },
+  {
+   "id": "a2153fcb87a0",
+   "found": "2026-12-16",
+   "backfill": false,
+   "sources": [
+    "AMLA · document library"
+   ],
+   "source": "amla-docs",
+   "title": "Blockchain Webinar - Call for expression of interest",
+   "link": "https://www.amla.europa.eu/document/download/84587cc6-6d5e-41e2-9c20-fba92a751cca_en?filename=Blockchain%20Webinar%20-%20Call%20for%20expression%20of%20interest.pdf",
+   "date": "2026-12-15",
+   "summary": "",
+   "matches": []
+  },
+  {
+   "id": "d78ab997af38",
+   "found": "2026-12-16",
+   "backfill": false,
+   "sources": [
+    "AMLA · reports & notes"
+   ],
+   "source": "amla-reports",
+   "title": "AMLA's 2026 Thematic Risk Report MLTF threats and vulnerabilities in the EU crypto-asset sector",
+   "link": "https://www.amla.europa.eu/document/download/00d9be1c-3d28-4781-addc-9cb3cb8587c3_en?filename=AMLA%27s%202026%20Thematic%20Risk%20Report%20MLTF%20threats%20and%20vulnerabilities%20in%20the%20EU%20crypto-asset%20sector.pdf",
+   "date": "2026-12-15",
+   "summary": "",
+   "matches": []
+  },
   {
    "id": "79fd89ee248f",
    "found": "2026-12-09",
