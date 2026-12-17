@@ -1,6 +1,6 @@
 // Written by monitor/fetch.py. Do not edit by hand.
 window.DIGEST={
- "generated": "2026-12-16T17:17+00:00",
+ "generated": "2026-12-17T13:10+00:00",
  "firstRun": false,
  "sources": [
   {
@@ -27,8 +27,8 @@ window.DIGEST={
    "url": "https://www.amla.europa.eu/node/105/rss_en",
    "kind": "rss",
    "state": "ok",
-   "fetched": 22,
-   "new": 0
+   "fetched": 23,
+   "new": 1
   },
   {
    "id": "amla-hearings",
@@ -81,7 +81,7 @@ window.DIGEST={
    "url": "https://www.afm.nl/nl-nl/rss-feed/nieuws-professionals",
    "kind": "rss",
    "state": "ok",
-   "fetched": 3,
+   "fetched": 2,
    "new": 0
   },
   {
@@ -118,6 +118,20 @@ window.DIGEST={
   }
  ],
  "items": [
+  {
+   "id": "9f7ce3c0bb7f",
+   "found": "2026-12-17",
+   "backfill": false,
+   "sources": [
+    "AMLA · document library"
+   ],
+   "source": "amla-docs",
+   "title": "Interpretative note - ITS 69 (3) AMLR",
+   "link": "https://www.amla.europa.eu/document/download/ec43ef87-e67b-4c40-85bf-b7639842700c_en?filename=Interpretative%20note%20-%20ITS%2069%20%283%29%20AMLR.pdf",
+   "date": "2026-12-17",
+   "summary": "",
+   "matches": []
+  },
   {
    "id": "223510ac7f88",
    "found": "2026-12-16",
