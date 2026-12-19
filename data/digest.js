@@ -1,6 +1,6 @@
 // Written by monitor/fetch.py. Do not edit by hand.
 window.DIGEST={
- "generated": "2026-12-18T12:51+00:00",
+ "generated": "2026-12-19T12:17+00:00",
  "firstRun": false,
  "sources": [
   {
@@ -10,7 +10,7 @@ window.DIGEST={
    "kind": "rss",
    "state": "ok",
    "fetched": 30,
-   "new": 0
+   "new": 1
   },
   {
    "id": "amla-consultations",
@@ -18,8 +18,8 @@ window.DIGEST={
    "url": "https://www.amla.europa.eu/node/8/rss_en",
    "kind": "rss",
    "state": "ok",
-   "fetched": 18,
-   "new": 0
+   "fetched": 19,
+   "new": 1
   },
   {
    "id": "amla-docs",
@@ -28,7 +28,7 @@ window.DIGEST={
    "kind": "rss",
    "state": "ok",
    "fetched": 23,
-   "new": 0
+   "new": 1
   },
   {
    "id": "amla-hearings",
@@ -36,8 +36,8 @@ window.DIGEST={
    "url": "https://www.amla.europa.eu/node/190/rss_en",
    "kind": "rss",
    "state": "ok",
-   "fetched": 15,
-   "new": 0
+   "fetched": 16,
+   "new": 1
   },
   {
    "id": "amla-events",
@@ -45,7 +45,7 @@ window.DIGEST={
    "url": "https://www.amla.europa.eu/node/4/rss_en",
    "kind": "rss",
    "state": "ok",
-   "fetched": 2,
+   "fetched": 3,
    "new": 0
   },
   {
@@ -80,9 +80,8 @@ window.DIGEST={
    "label": "AFM · news for professionals (AML items only)",
    "url": "https://www.afm.nl/nl-nl/rss-feed/nieuws-professionals",
    "kind": "rss",
-   "state": "ok",
-   "fetched": 2,
-   "new": 0
+   "state": "error",
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "id": "tk",
@@ -90,8 +89,8 @@ window.DIGEST={
    "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Document",
    "kind": "tk",
    "state": "ok",
-   "fetched": 5,
-   "new": 0
+   "fetched": 6,
+   "new": 1
   },
   {
    "id": "ob",
@@ -118,6 +117,94 @@ window.DIGEST={
   }
  ],
  "items": [
+  {
+   "id": "f25ba6b47ea0",
+   "found": "2026-12-19",
+   "backfill": false,
+   "sources": [
+    "AMLA · news & press releases"
+   ],
+   "source": "amla-news",
+   "title": "Press Release: AMLA consults on new EU-wide risk factor guidelines",
+   "link": "https://www.amla.europa.eu/press-release-amla-consults-new-eu-wide-risk-factor-guidelines_en",
+   "date": "2026-12-18",
+   "summary": "AMLA has launched a public consultation on draft Guidelines on risk factors and suspicious indicators, bringing together seven mandates under the Anti-Money Laundering Regulation into a single instrument.",
+   "matches": []
+  },
+  {
+   "id": "450869fb65e8",
+   "found": "2026-12-19",
+   "backfill": false,
+   "sources": [
+    "AMLA · public consultations"
+   ],
+   "source": "amla-consultations",
+   "title": "Consultation on draft Guidelines on risk factors",
+   "link": "https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-risk-factors_en",
+   "date": "2026-12-18",
+   "summary": "AMLA welcomes contributions on the Draft Guidelines on risk factors and suspicious indicators.",
+   "matches": []
+  },
+  {
+   "id": "6b7e4b16d47a",
+   "found": "2026-12-19",
+   "backfill": false,
+   "sources": [
+    "AMLA · document library"
+   ],
+   "source": "amla-docs",
+   "title": "Press Release - AMLA consults on risk factors",
+   "link": "https://www.amla.europa.eu/document/download/3bb971fd-cfa5-45f5-96d6-4cb73ec2c875_en?filename=Press%20Release%20-%20PC%20on%20risk%20factors.pdf",
+   "date": "2026-12-18",
+   "summary": "",
+   "matches": []
+  },
+  {
+   "id": "ce96783089cc",
+   "found": "2026-12-19",
+   "backfill": false,
+   "sources": [
+    "AMLA · public hearings",
+    "AMLA · events"
+   ],
+   "source": "amla-hearings",
+   "title": "Public Hearing on the draft Guidelines on risk factors",
+   "link": "https://www.amla.europa.eu/events/public-hearing-draft-guidelines-risk-factors-2027-02-05_en",
+   "date": "2026-12-18",
+   "summary": "Public hearing on the draft Guidelines issued under Articles 20(3), 32(1), 34(5), 37(3), 40(2), 42(2) and 69(5) of Regulation (EU) 2024/1624",
+   "matches": [
+    {
+     "id": "its-str",
+     "how": "Art. 69(5) AMLR",
+     "suggest": "Public hearing: add it as a step in the version history."
+    },
+    {
+     "id": "gl-str",
+     "how": "Art. 69(5) AMLR",
+     "suggest": "Public hearing: add it as a step in the version history."
+    }
+   ]
+  },
+  {
+   "id": "68e5ec4055bb",
+   "found": "2026-12-19",
+   "backfill": false,
+   "sources": [
+    "Tweede Kamer · parliamentary documents"
+   ],
+   "source": "tk",
+   "title": "Verslag (initiatief)wetsvoorstel (nader): Verslag",
+   "link": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Document(d423b710-cba9-4337-bc8a-7d4b215490a2)/resource",
+   "date": "2026-12-18",
+   "summary": "Regels ter implementatie van Richtlijn (EU) 2024/1640 en uitvoering van Verordening (EU) 2024/1624 tot voorkoming van het gebruik van het financiële stelsel voor witwassen of terrorismefinanciering (Implementatiewet ter voorkoming van witwassen en terrorismefinanciering)  · dossier 37075",
+   "matches": [
+    {
+     "id": "nl-implementatiewet",
+     "how": "keyword “implementatiewet ter voorkoming van witwassen”",
+     "suggest": "Add as a source if relevant."
+    }
+   ]
+  },
   {
    "id": "9f7ce3c0bb7f",
    "found": "2026-12-17",
