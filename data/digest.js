@@ -1,6 +1,6 @@
 // Written by monitor/fetch.py. Do not edit by hand.
 window.DIGEST={
- "generated": "2026-12-21T15:29+00:00",
+ "generated": "2026-12-22T14:07+00:00",
  "firstRun": false,
  "sources": [
   {
@@ -81,8 +81,8 @@ window.DIGEST={
    "url": "https://www.afm.nl/nl-nl/rss-feed/nieuws-professionals",
    "kind": "rss",
    "state": "ok",
-   "fetched": 2,
-   "new": 0
+   "fetched": 3,
+   "new": 1
   },
   {
    "id": "tk",
@@ -100,7 +100,7 @@ window.DIGEST={
    "kind": "sru",
    "state": "ok",
    "fetched": 25,
-   "new": 0
+   "new": 2
   },
   {
    "id": "dnb",
@@ -118,6 +118,54 @@ window.DIGEST={
   }
  ],
  "items": [
+  {
+   "id": "63518ecdd4b2",
+   "found": "2026-12-22",
+   "backfill": false,
+   "sources": [
+    "AFM · news for professionals (AML items only)"
+   ],
+   "source": "afm",
+   "title": "Regels voor financiële ondernemingen in Caribisch Nederland aangepast",
+   "link": "https://www.afm.nl/nl-nl/sector/actueel/2026/dec/sb-cn-regels-aangepast",
+   "date": "2026-12-22",
+   "summary": "De Autoriteit Financiële Markten (AFM) en De Nederlandsche Bank (DNB) hebben de 'Beleidsregel AFM en DNB toepassing en uitvoering Wfm BES en Wwft BES 2012' en de 'Regeling AFM en DNB nadere voorschriften Wfm BES en Wwft BES 2012' aangepast.",
+   "matches": [
+    {
+     "id": "nl-afm-wwft",
+     "how": "keyword “wwft”",
+     "suggest": "Add as a source if relevant."
+    }
+   ]
+  },
+  {
+   "id": "2e691237c2cb",
+   "found": "2026-12-22",
+   "backfill": false,
+   "sources": [
+    "Staatsblad & Staatscourant"
+   ],
+   "source": "ob",
+   "title": "Regeling van 10 december 2026 tot wijziging van de Regeling AFM en DNB nadere voorschriften Wfm BES en Wwft BES 2012",
+   "link": "https://zoek.officielebekendmakingen.nl/stcrt-2026-45069.html",
+   "date": "2026-12-22",
+   "summary": "Staatscourant",
+   "matches": []
+  },
+  {
+   "id": "b9e8aeb396a8",
+   "found": "2026-12-22",
+   "backfill": false,
+   "sources": [
+    "Staatsblad & Staatscourant"
+   ],
+   "source": "ob",
+   "title": "Beleidsregel van 10 december 2026 tot wijziging van de Beleidsregel AFM en DNB toepassing en uitvoering Wfm BES en Wwft BES 2012",
+   "link": "https://zoek.officielebekendmakingen.nl/stcrt-2026-45068.html",
+   "date": "2026-12-22",
+   "summary": "Staatscourant",
+   "matches": []
+  },
   {
    "id": "f25ba6b47ea0",
    "found": "2026-12-19",
