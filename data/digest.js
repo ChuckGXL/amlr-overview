@@ -1,6 +1,6 @@
 // Written by monitor/fetch.py. Do not edit by hand.
 window.DIGEST={
- "generated": "2026-12-22T14:07+00:00",
+ "generated": "2026-12-23T13:53+00:00",
  "firstRun": false,
  "sources": [
   {
@@ -10,7 +10,7 @@ window.DIGEST={
    "kind": "rss",
    "state": "ok",
    "fetched": 30,
-   "new": 0
+   "new": 1
   },
   {
    "id": "amla-consultations",
@@ -28,7 +28,7 @@ window.DIGEST={
    "kind": "rss",
    "state": "ok",
    "fetched": 23,
-   "new": 0
+   "new": 2
   },
   {
    "id": "amla-hearings",
@@ -81,7 +81,7 @@ window.DIGEST={
    "url": "https://www.afm.nl/nl-nl/rss-feed/nieuws-professionals",
    "kind": "rss",
    "state": "ok",
-   "fetched": 3,
+   "fetched": 4,
    "new": 1
   },
   {
@@ -90,7 +90,7 @@ window.DIGEST={
    "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Document",
    "kind": "tk",
    "state": "ok",
-   "fetched": 6,
+   "fetched": 3,
    "new": 0
   },
   {
@@ -100,7 +100,7 @@ window.DIGEST={
    "kind": "sru",
    "state": "ok",
    "fetched": 25,
-   "new": 2
+   "new": 0
   },
   {
    "id": "dnb",
@@ -118,6 +118,80 @@ window.DIGEST={
   }
  ],
  "items": [
+  {
+   "id": "f1e48e5c1de7",
+   "found": "2026-12-23",
+   "backfill": false,
+   "sources": [
+    "AMLA · news & press releases"
+   ],
+   "source": "amla-news",
+   "title": "AMLA 2026 in review",
+   "link": "https://www.amla.europa.eu/amla-2026-review_en",
+   "date": "2026-12-23",
+   "summary": "As 2026 draws to a close, AMLA looks back on a year of significant progress in establishing a stronger and more coordinated European response to money laundering and terrorist financing.",
+   "matches": []
+  },
+  {
+   "id": "d68b0abc7969",
+   "found": "2026-12-23",
+   "backfill": false,
+   "sources": [
+    "AMLA · document library"
+   ],
+   "source": "amla-docs",
+   "title": "List of respondents - Consultation on the draft Guidelines on ongoing monitoring of a business relationship",
+   "link": "https://www.amla.europa.eu/document/download/1067d420-7573-4991-a80f-42794ffa3ae0_en?filename=Ongoing_monitoring_list_of_respondents.pdf",
+   "date": "2026-12-22",
+   "summary": "",
+   "matches": [
+    {
+     "id": "gl-monitoring",
+     "how": "keyword “ongoing monitoring”",
+     "suggest": "Add as a source if relevant."
+    }
+   ]
+  },
+  {
+   "id": "52db431adc62",
+   "found": "2026-12-23",
+   "backfill": false,
+   "sources": [
+    "AMLA · document library"
+   ],
+   "source": "amla-docs",
+   "title": "List of respondents - Consultation on the draft Guidelines on business-wide risk assessment",
+   "link": "https://www.amla.europa.eu/document/download/f720848a-da64-439f-a2db-25a1e388cd33_en?filename=BWRA_list_of_respondents.pdf",
+   "date": "2026-12-22",
+   "summary": "",
+   "matches": [
+    {
+     "id": "gl-sira",
+     "how": "keyword “business-wide risk assessment”",
+     "suggest": "Add as a source if relevant."
+    }
+   ]
+  },
+  {
+   "id": "d92cbbb86251",
+   "found": "2026-12-23",
+   "backfill": false,
+   "sources": [
+    "AFM · news for professionals (AML items only)"
+   ],
+   "source": "afm",
+   "title": "Europese toezichthouder publiceert richtsnoeren en start consultaties over anti-witwas- en anti-terrorismefinancieringsregels",
+   "link": "https://www.afm.nl/nl-nl/sector/actueel/2026/dec/sb-amla-richtsnoeren-consultaties",
+   "date": "2026-12-22",
+   "summary": "De Europese toezichthouder ter voorkoming van witwassen en terrorismefinanciering (AMLA) heeft twee richtsnoeren gepubliceerd en is twee openbare consultaties gestart over lagere regelgeving voor de nieuwe Europese regels ter voorkoming van witwassen en terrorismefinanciering. Deze publicaties geven instellingen…",
+   "matches": [
+    {
+     "id": "nl-afm-wwft",
+     "how": "keyword “witwassen”",
+     "suggest": "Add as a source if relevant."
+    }
+   ]
+  },
   {
    "id": "63518ecdd4b2",
    "found": "2026-12-22",
