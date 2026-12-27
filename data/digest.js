@@ -1,6 +1,6 @@
 // Written by monitor/fetch.py. Do not edit by hand.
 window.DIGEST={
- "generated": "2026-12-26T13:11+00:00",
+ "generated": "2026-12-27T13:23+00:00",
  "firstRun": false,
  "sources": [
   {
