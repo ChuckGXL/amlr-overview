@@ -1,6 +1,6 @@
 // Written by monitor/fetch.py. Do not edit by hand.
 window.DIGEST={
- "generated": "2026-12-27T13:23+00:00",
+ "generated": "2026-12-28T16:45+00:00",
  "firstRun": false,
  "sources": [
   {
@@ -90,7 +90,7 @@ window.DIGEST={
    "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Document",
    "kind": "tk",
    "state": "ok",
-   "fetched": 2,
+   "fetched": 1,
    "new": 0
   },
   {
